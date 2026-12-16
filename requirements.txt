@@ -1,0 +1,12 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+joblib
+pillow
+imbalanced-learn
+xgboost
+torch
+streamlit>=1.50
+kagglehub        # optional: auto-download of the Kaggle dataset

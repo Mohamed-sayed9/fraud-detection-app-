@@ -1,0 +1,5 @@
+﻿creditcard.csv
+output/flagged_iqr.csv
+__pycache__/
+.venv/
+venv/
